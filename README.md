@@ -15,5 +15,9 @@
 4. Click **Load unpacked** and select the unzipped `perq-extension-main` folder.
 5. Visit `youtube.com`, `spotify.com`, or `github.com` to see Perq in action!
 
-## 👩‍💻 Author
-- **Saachi C Deshpande** (SRN: R25EF227) — B.Tech CSE (Section E), REVA University, Bengaluru
+## Team Members
+
+1. Savantika – Frontend Development
+2. Saachi – Extension Interface
+3. Rohini – Extension Functionality
+4. Rikhil – Offer Data and Integration
